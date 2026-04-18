@@ -83,7 +83,7 @@ npm install node-captcha
 ## 运行要求
 
 - Node.js 14+
-- 当前平台需要被 `@napi-rs/canvas` 支持
+- 需要支持 `@napi-rs/canvas`
 
 ## 模块引入方式
 
@@ -115,8 +115,8 @@ import { withChars, withBackgrounds } from 'node-captcha/click';
 - `node-captcha/slide`
 - `node-captcha/slide-region`
 - `node-captcha/rotate`
-- `node-captcha/base/tools` ← 推荐给普通用户使用的图片/字体工具
-- `node-captcha/base/canvas-adapter` ← 仅建议高级自定义适配场景使用
+- `node-captcha/base/tools` ← 图片/字体工具
+- `node-captcha/base/canvas-adapter` ← 高级自定义适配场景使用
 
 ## 模块格式支持
 
@@ -128,9 +128,9 @@ import { withChars, withBackgrounds } from 'node-captcha/click';
 
 ## Base 工具封装
 
-对于普通使用者，优先直接从主入口使用 `loadImageFromPath`、`loadImageFromBuffer`、`registerFontFromPath`；如果你更偏好子路径导入，也可以使用 `node-captcha/base/tools`。
+对于普通使用者，优先直接从主入口使用 `loadImageFromPath`、`loadImageFromBuffer`、`registerFontFromPath`；如果更偏好子路径导入，也可以使用 `node-captcha/base/tools`。
 
-为了避免业务方直接导入 `@napi-rs/canvas`，本库在 `node-captcha/base/tools` 下提供了公开工具方法：
+`node-captcha/base/tools` 提供了公开工具方法：
 
 - `loadImageFromPath(path)`
 - `loadImageFromBuffer(buffer)`
@@ -431,30 +431,6 @@ const ok = validateRotate(userAngle, targetAngle, padding);
 import { validateClick, validateSlide, validateRotate } from 'node-captcha';
 ```
 
-## 自定义 Canvas 适配器
-
-```ts
-import { setCanvasAdapter } from 'node-captcha/base/canvas-adapter';
-
-setCanvasAdapter({
-  createCanvas: (width, height) => {
-    throw new Error('Not implemented');
-  },
-  loadImage: async () => {
-    throw new Error('Not implemented');
-  },
-  getContext: () => {
-    throw new Error('Not implemented');
-  },
-});
-```
-
-## 兼容性说明
-
-主要兼容性约束来自原生渲染依赖：
-
-- 安装兼容性取决于 `@napi-rs/canvas`
-- 如果上游提供了当前平台的预编译二进制，通常安装会比较顺利
 
 ## License
 
