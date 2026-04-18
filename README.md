@@ -129,7 +129,7 @@ After build, the package publishes:
 
 For normal consumers, prefer `loadImageFromPath`, `loadImageFromBuffer`, and `registerFontFromPath` from the main package entry, or use `node-captcha/base/tools` if you prefer subpath imports.
 
-To keep consumers from importing `@napi-rs/canvas` directly, the package exposes public helper utilities under `node-captcha/base/tools`:
+To keep from importing `@napi-rs/canvas` directly, the package exposes public helper utilities under `node-captcha/base/tools`:
 
 - `loadImageFromPath(path)`
 - `loadImageFromBuffer(buffer)`
@@ -430,30 +430,6 @@ const ok = validateRotate(userAngle, targetAngle, padding);
 import { validateClick, validateSlide, validateRotate } from 'node-captcha';
 ```
 
-## Custom Canvas Adapter
-
-```ts
-import { setCanvasAdapter } from 'node-captcha/base/canvas-adapter';
-
-setCanvasAdapter({
-  createCanvas: (width, height) => {
-    throw new Error('Not implemented');
-  },
-  loadImage: async () => {
-    throw new Error('Not implemented');
-  },
-  getContext: () => {
-    throw new Error('Not implemented');
-  },
-});
-```
-
-## Compatibility Notes
-
-The main compatibility constraint is the native rendering dependency:
-
-- installation support follows `@napi-rs/canvas`
-- if upstream provides a binary for the target OS and CPU, installation is usually smooth
 
 ## License
 
