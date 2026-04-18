@@ -1,7 +1,29 @@
 {
   "name": "node-captcha",
   "version": "0.0.1",
+  "private": false,
   "description": "Behavioral captcha generators for Node.js, including click, slide, drag, and rotate variants",
+  "license": "Apache-2.0",
+  "email": "wengaolng@gmail.com",
+  "author": "Awen <wengaolng@gmail.com>",
+  "keywords": [
+    "captcha",
+    "behavioral-captcha",
+    "verification",
+    "click",
+    "slide",
+    "drag",
+    "rotate",
+    "nodejs",
+    "typescript"
+  ],
+  "bugs": {
+    "url": "https://github.com/wenlng/node-captcha/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wenlng/node-captcha.git"
+  },
   "main": "./dist/index.js",
   "module": "./dist-esm/index.js",
   "types": "./dist/index.d.ts",
@@ -64,19 +86,6 @@
     "dev": "tsc --watch",
     "prepublishOnly": "npm run build"
   },
-  "keywords": [
-    "captcha",
-    "behavioral-captcha",
-    "verification",
-    "click",
-    "slide",
-    "drag",
-    "rotate",
-    "nodejs",
-    "typescript"
-  ],
-  "author": "",
-  "license": "Apache-2.0",
   "engines": {
     "node": ">=14.0.0"
   },
