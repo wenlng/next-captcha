@@ -1,0 +1,1 @@
+The font file size exceeds the limit. Please download the required fonts from https://github.com/wenlng/go-captcha-resources/tree/master/sourcedata/fonts and move them to this directory.

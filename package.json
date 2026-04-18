@@ -1,0 +1,90 @@
+{
+  "name": "node-captcha",
+  "version": "0.0.1",
+  "description": "Behavioral captcha generators for Node.js, including click, slide, drag, and rotate variants",
+  "main": "./dist/index.js",
+  "module": "./dist-esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist-esm/index.js",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./click": {
+      "types": "./dist/click/index.d.ts",
+      "import": "./dist-esm/click/index.js",
+      "require": "./dist/click/index.js",
+      "default": "./dist/click/index.js"
+    },
+    "./slide": {
+      "types": "./dist/slide/index.d.ts",
+      "import": "./dist-esm/slide/index.js",
+      "require": "./dist/slide/index.js",
+      "default": "./dist/slide/index.js"
+    },
+    "./slide-region": {
+      "types": "./dist/slide-region/index.d.ts",
+      "import": "./dist-esm/slide-region/index.js",
+      "require": "./dist/slide-region/index.js",
+      "default": "./dist/slide-region/index.js"
+    },
+    "./rotate": {
+      "types": "./dist/rotate/index.d.ts",
+      "import": "./dist-esm/rotate/index.js",
+      "require": "./dist/rotate/index.js",
+      "default": "./dist/rotate/index.js"
+    },
+    "./base/canvas-adapter": {
+      "types": "./dist/base/canvas-adapter.d.ts",
+      "import": "./dist-esm/base/canvas-adapter.js",
+      "require": "./dist/base/canvas-adapter.js",
+      "default": "./dist/base/canvas-adapter.js"
+    },
+    "./base/tools": {
+      "types": "./dist/base/tools.d.ts",
+      "import": "./dist-esm/base/tools.js",
+      "require": "./dist/base/tools.js",
+      "default": "./dist/base/tools.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "dist-esm",
+    "README.md",
+    "README_zh.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "npm run build:cjs && npm run build:esm",
+    "build:cjs": "tsc -p tsconfig.json",
+    "build:esm": "tsc -p tsconfig.esm.json && node ./scripts/fix-esm.mjs",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "captcha",
+    "behavioral-captcha",
+    "verification",
+    "click",
+    "slide",
+    "drag",
+    "rotate",
+    "nodejs",
+    "typescript"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.86"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
