@@ -7,6 +7,7 @@
  */
 
 import { createCanvas, loadImage, getContext } from '../base/canvas-adapter';
+import { drawImageCoverRandom } from '../base/helper';
 import { CaptchaData, Block, Options, Resources, Option, Resource, DeadZoneDirectionType } from './types';
 import { defaultOptions, defaultResource } from './default';
 import { randInt, randIndex } from '../base/random';
@@ -275,7 +276,7 @@ export class SlideCaptcha {
     if (bgImage) {
       let drawSuccess = false;
       try {
-        ctx.drawImage(bgImage, 0, 0, size.width, size.height);
+        drawImageCoverRandom(ctx, bgImage, 0, 0, size.width, size.height);
         drawSuccess = true;
       } catch (e: any) {
         logger.warn('Failed to draw background image:', e?.message || String(e));
@@ -309,7 +310,7 @@ export class SlideCaptcha {
 
     const bgCanvas = await bgImage.toBuffer();
     const bg = await loadImage(bgCanvas);
-    ctx.drawImage(bg, block.x, block.y, block.width, block.height, 0, 0, block.width, block.height);
+    drawImageCoverRandom(ctx, bg, -block.x, -block.y, bgImage.getWidth(), bgImage.getHeight());
 
     ctx.globalCompositeOperation = 'destination-in';
     ctx.drawImage(maskImage, 0, 0, block.width, block.height);

@@ -1,4 +1,4 @@
-const { createCanvas, getContext, loadImage } = require('node-captcha');
+const { createCanvas, getContext, loadImage } = require('next-captcha');
 
 function randomInt(min, max) {
   const lower = Math.ceil(Math.min(min, max));

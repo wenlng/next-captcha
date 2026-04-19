@@ -2,20 +2,20 @@
 <img width="120" style="padding-top: 50px; margin: 0;" src="https://github.com/wenlng/git-assets/blob/master/go-captcha/gocaptcha_logo.svg?raw=true"/>
 <h1 style="margin: 0; padding: 0">GoCaptcha</h1>
 <p>Behavior Captcha Of Node.js</p>
-<a href="https://www.npmjs.com/package/node-captcha"><img src="https://img.shields.io/npm/v/node-captcha.svg"/></a>
+<a href="https://www.npmjs.com/package/next-captcha"><img src="https://img.shields.io/npm/v/next-captcha.svg"/></a>
 <a href="./package.json"><img src="https://img.shields.io/badge/Node-%3E%3D14-green.svg"/></a>
 <a href="./package.json"><img src="https://img.shields.io/badge/TypeScript-Supported-blue.svg"/></a>
 <a href="./package.json"><img src="https://img.shields.io/badge/License-Apache2.0-green.svg"/></a>
 <a href="./README.md"><img src="https://img.shields.io/badge/CJS%20%2B%20ESM-Supported-orange.svg"/></a>
-<a href="https://github.com/wenlng/node-captcha"><img src="https://img.shields.io/github/stars/wenlng/node-captcha.svg"/></a>
-<a href="https://github.com/wenlng/node-captcha"><img src="https://img.shields.io/github/last-commit/wenlng/node-captcha.svg"/></a>
+<a href="https://github.com/wenlng/next-captcha"><img src="https://img.shields.io/github/stars/wenlng/next-captcha.svg"/></a>
+<a href="https://github.com/wenlng/next-captcha"><img src="https://img.shields.io/github/last-commit/wenlng/next-captcha.svg"/></a>
 </div>
 
 <br/>
 
 > English | [中文](README_zh.md)
 
-<p style="text-align: center"><strong>node-captcha</strong> is a powerful, modular, and highly customizable behavioral CAPTCHA library for Node.js that supports multiple interactive CAPTCHA types: Click, Slide, Drag-Drop, and Rotate.</p>
+<p style="text-align: center"><strong>next-captcha</strong> is a powerful, modular, and highly customizable behavioral CAPTCHA library for Node.js that supports multiple interactive CAPTCHA types: Click, Slide, Drag-Drop, and Rotate.</p>
 
 <p style="text-align: center"> ⭐️ If it helps you, please give a star.</p>
 
@@ -34,7 +34,7 @@
 |----------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [document](http://gocaptcha.wencodes.com)                                  | GoCaptcha Documentation                                                                                                                                                                                       |
 | [online demo](http://gocaptcha.wencodes.com/demo/)                         | GoCaptcha Online Demo                                                                                                                                                                                         |
-| [node-captcha](https://github.com/wenlng/node-captcha)                     | NodeJS CAPTCHA Library                                                                                                                                                                                        |
+| [next-captcha](https://github.com/wenlng/next-captcha)                     | NodeJS CAPTCHA Library                                                                                                                                                                                        |
 | [go-captcha-example](https://github.com/wenlng/go-captcha-example)         | Golang + Web + APP Example                                                                                                                                                                                    |
 | [go-captcha-assets](https://github.com/wenlng/go-captcha-assets)           | Embedded Resource Assets for Golang                                                                                                                                                                           |
 | [go-captcha](https://github.com/wenlng/go-captcha)                         | Golang CAPTCHA Library                                                                                                                                                                                        |
@@ -64,7 +64,7 @@
 
 ## CAPTCHA Types
 
-`node-captcha` supports the following four CAPTCHA types, each with its own interaction style, generation logic, and usage scenario:
+`next-captcha` supports the following four CAPTCHA types, each with its own interaction style, generation logic, and usage scenario:
 
 1. **Click CAPTCHA**: Users click specified text or shape targets on the master image, supporting text mode and shape mode.
 2. **Slide CAPTCHA**: Users slide a puzzle tile to the correct position on the master image, supporting basic mode and drag-drop mode.
@@ -76,7 +76,7 @@
 ## Installation
 
 ```bash
-npm install node-captcha
+npm install next-captcha
 ```
 
 ## Runtime Requirements
@@ -89,33 +89,33 @@ npm install node-captcha
 ### CommonJS
 
 ```js
-const { ClickBuilder } = require('node-captcha');
-const Click = require('node-captcha/click');
+const { ClickBuilder } = require('next-captcha');
+const Click = require('next-captcha/click');
 ```
 
 ### Native ESM
 
 ```js
-import { ClickBuilder } from 'node-captcha';
-import * as Click from 'node-captcha/click';
+import { ClickBuilder } from 'next-captcha';
+import * as Click from 'next-captcha/click';
 ```
 
 ### TypeScript
 
 ```ts
-import { ClickBuilder, loadImageFromPath } from 'node-captcha';
-import { withChars, withBackgrounds } from 'node-captcha/click';
+import { ClickBuilder, loadImageFromPath } from 'next-captcha';
+import { withChars, withBackgrounds } from 'next-captcha/click';
 ```
 
 ## Package Exports
 
-- `node-captcha`
-- `node-captcha/click`
-- `node-captcha/slide`
-- `node-captcha/slide-region`
-- `node-captcha/rotate`
-- `node-captcha/base/tools` ← recommended for public image/font helpers
-- `node-captcha/base/canvas-adapter` ← advanced adapter customization only
+- `next-captcha`
+- `next-captcha/click`
+- `next-captcha/slide`
+- `next-captcha/slide-region`
+- `next-captcha/rotate`
+- `next-captcha/base/tools` ← recommended for public image/font helpers
+- `next-captcha/base/canvas-adapter` ← advanced adapter customization only
 
 ## Module Format Support
 
@@ -127,9 +127,9 @@ After build, the package publishes:
 
 ## Base Utility Helpers
 
-For normal consumers, prefer `loadImageFromPath`, `loadImageFromBuffer`, and `registerFontFromPath` from the main package entry, or use `node-captcha/base/tools` if you prefer subpath imports.
+For normal consumers, prefer `loadImageFromPath`, `loadImageFromBuffer`, and `registerFontFromPath` from the main package entry, or use `next-captcha/base/tools` if you prefer subpath imports.
 
-To keep from importing `@napi-rs/canvas` directly, the package exposes public helper utilities under `node-captcha/base/tools`:
+To keep from importing `@napi-rs/canvas` directly, the package exposes public helper utilities under `next-captcha/base/tools`:
 
 - `loadImageFromPath(path)`
 - `loadImageFromBuffer(buffer)`
@@ -158,14 +158,14 @@ Modes:
 ### Example: Text Click CAPTCHA
 
 ```ts
-import { ClickBuilder, loadImageFromPath } from 'node-captcha';
+import { ClickBuilder, loadImageFromPath } from 'next-captcha';
 import {
   withBackgrounds,
   withChars,
   withRangeLen,
   withRangeVerifyLen,
-} from 'node-captcha/click';
-import { loadImageFromPath } from 'node-captcha/base/tools';
+} from 'next-captcha/click';
+import { loadImageFromPath } from 'next-captcha/base/tools';
 
 const builder = new ClickBuilder();
 
@@ -190,9 +190,9 @@ const thumbImage = await data.getThumbImage().toBuffer();
 ### Example: Shape Click CAPTCHA
 
 ```ts
-import { ClickBuilder, loadImageFromPath } from 'node-captcha';
-import { withBackgrounds, withShapes } from 'node-captcha/click';
-import { loadImageFromPath } from 'node-captcha/base/tools';
+import { ClickBuilder, loadImageFromPath } from 'next-captcha';
+import { withBackgrounds, withShapes } from 'next-captcha/click';
+import { loadImageFromPath } from 'next-captcha/base/tools';
 
 const builder = new ClickBuilder();
 
@@ -267,7 +267,7 @@ const data = await captcha.generate();
 ### Click Validation
 
 ```ts
-import { validate as validateClick } from 'node-captcha/click';
+import { validate as validateClick } from 'next-captcha/click';
 const ok = validateClick(srcX, srcY, x, y, width, height, padding);
 ```
 
@@ -285,9 +285,9 @@ Modes:
 ### Example
 
 ```ts
-import { SlideBuilder, loadImageFromPath } from 'node-captcha';
-import { withBackgrounds, withGraphImages } from 'node-captcha/slide';
-import { loadImageFromPath } from 'node-captcha/base/tools';
+import { SlideBuilder, loadImageFromPath } from 'next-captcha';
+import { withBackgrounds, withGraphImages } from 'next-captcha/slide';
+import { loadImageFromPath } from 'next-captcha/base/tools';
 
 const builder = new SlideBuilder();
 
@@ -309,7 +309,7 @@ const data = await captcha.generate();
 ### Drag-Drop Example
 
 ```ts
-import { SlideRegionBuilder } from 'node-captcha/slide-region';
+import { SlideRegionBuilder } from 'next-captcha/slide-region';
 
 const builder = new SlideRegionBuilder();
 const captcha = builder.makeDragDrop();
@@ -350,13 +350,13 @@ const captcha = builder.makeDragDrop();
 ### Slide Validation
 
 ```ts
-import { validate as validateSlide } from 'node-captcha/slide';
+import { validate as validateSlide } from 'next-captcha/slide';
 const ok = validateSlide(srcX, srcY, x, y, padding);
 ```
 
 ### Drag-Drop Alias Module
 
-`node-captcha/slide-region` also provides:
+`next-captcha/slide-region` also provides:
 
 - `SlideRegionBuilder`
 - `SlideRegionCaptcha`
@@ -371,9 +371,9 @@ Rotate CAPTCHA asks the user to rotate a thumbnail image until it visually match
 ### Example
 
 ```ts
-import { RotateBuilder, loadImageFromPath } from 'node-captcha';
-import { withImages, withRangeAnglePos } from 'node-captcha/rotate';
-import { loadImageFromPath } from 'node-captcha/base/tools';
+import { RotateBuilder, loadImageFromPath } from 'next-captcha';
+import { withImages, withRangeAnglePos } from 'next-captcha/rotate';
+import { loadImageFromPath } from 'next-captcha/base/tools';
 
 const builder = new RotateBuilder();
 
@@ -418,7 +418,7 @@ const data = await captcha.generate();
 ### Rotate Validation
 
 ```ts
-import { validate as validateRotate } from 'node-captcha/rotate';
+import { validate as validateRotate } from 'next-captcha/rotate';
 const ok = validateRotate(userAngle, targetAngle, padding);
 ```
 
@@ -427,7 +427,7 @@ const ok = validateRotate(userAngle, targetAngle, padding);
 ## Validation Helpers from Main Entry
 
 ```ts
-import { validateClick, validateSlide, validateRotate } from 'node-captcha';
+import { validateClick, validateSlide, validateRotate } from 'next-captcha';
 ```
 
 

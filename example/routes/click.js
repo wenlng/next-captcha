@@ -1,5 +1,5 @@
 const express = require('express');
-const { ClickBuilder, Click, validateClick } = require('node-captcha');
+const { ClickBuilder, Click, validateClick } = require('next-captcha');
 const { loadImageResources, clickChars, clickCaptchaFonts, clickImagePaths, clickThumbPaths } = require('../lib/assets');
 const { createCaptchaId, setCaptcha, getCaptcha, deleteCaptcha, isCaptchaExpired } = require('../lib/store');
 

@@ -2,20 +2,20 @@
 <img width="120" style="padding-top: 50px; margin: 0;" src="https://github.com/wenlng/git-assets/blob/master/go-captcha/gocaptcha_logo.svg?raw=true"/>
 <h1 style="margin: 0; padding: 0">GoCaptcha</h1>
 <p>Node.js 行为验证码</p>
-<a href="https://www.npmjs.com/package/node-captcha"><img src="https://img.shields.io/npm/v/node-captcha.svg"/></a>
+<a href="https://www.npmjs.com/package/next-captcha"><img src="https://img.shields.io/npm/v/next-captcha.svg"/></a>
 <a href="./package.json"><img src="https://img.shields.io/badge/Node-%3E%3D14-green.svg"/></a>
 <a href="./package.json"><img src="https://img.shields.io/badge/TypeScript-Supported-blue.svg"/></a>
 <a href="./package.json"><img src="https://img.shields.io/badge/License-Apache2.0-green.svg"/></a>
 <a href="./README.md"><img src="https://img.shields.io/badge/CJS%20%2B%20ESM-Supported-orange.svg"/></a>
-<a href="https://github.com/wenlng/node-captcha"><img src="https://img.shields.io/github/stars/wenlng/node-captcha.svg"/></a>
-<a href="https://github.com/wenlng/node-captcha"><img src="https://img.shields.io/github/last-commit/wenlng/node-captcha.svg"/></a>
+<a href="https://github.com/wenlng/next-captcha"><img src="https://img.shields.io/github/stars/wenlng/next-captcha.svg"/></a>
+<a href="https://github.com/wenlng/next-captcha"><img src="https://img.shields.io/github/last-commit/wenlng/next-captcha.svg"/></a>
 </div>
 
 <br/>
 
 > [English](README.md) | 中文
 
-<p style="text-align: center"><a style="font-weight: bold" href="./README.md">node-captcha</a> 是一个功能强大、模块化且高度可定制的 Node.js 行为式验证码库，支持多种交互式验证码类型：点选（Click）、滑动（Slide）、拖拽（Drag-Drop）和旋转（Rotate）。</p>
+<p style="text-align: center"><a style="font-weight: bold" href="./README.md">next-captcha</a> 是一个功能强大、模块化且高度可定制的 Node.js 行为式验证码库，支持多种交互式验证码类型：点选（Click）、滑动（Slide）、拖拽（Drag-Drop）和旋转（Rotate）。</p>
 
 <p style="text-align: center"> ⭐️ 如果能帮助到你，请随手给点一个 star</p>
 
@@ -34,7 +34,7 @@
 |----------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
 | [document](http://gocaptcha.wencodes.com)                                  | GoCaptcha 文档                                                                                |
 | [online demo](http://gocaptcha.wencodes.com/demo/)                         | GoCaptcha 在线演示                                                                              |
-| [node-captcha](https://github.com/wenlng/node-captcha)                     | NodeJS 验证码                                                                                  |
+| [next-captcha](https://github.com/wenlng/next-captcha)                     | NodeJS 验证码                                                                                  |
 | [go-captcha-example](https://github.com/wenlng/go-captcha-example)         | Golang + 前端 + APP实例                                                                         |
 | [go-captcha-assets](https://github.com/wenlng/go-captcha-assets)           | Golang 内嵌素材资源                                                                               |
 | [go-captcha](https://github.com/wenlng/go-captcha)                         | Golang 验证码                                                                                  |
@@ -65,7 +65,7 @@
 
 ## 验证码类型
 
-`node-captcha` 支持以下四种验证码类型，每种类型都有不同的交互方式、生成逻辑和适用场景：
+`next-captcha` 支持以下四种验证码类型，每种类型都有不同的交互方式、生成逻辑和适用场景：
 
 1. **点选验证码（Click）**：用户在主图中点击指定文字或图形目标，支持文本模式和图形模式。
 2. **滑动验证码（Slide）**：用户将拼图块滑动到主图中的正确位置，支持基础模式和拖拽模式。
@@ -77,7 +77,7 @@
 ## 安装
 
 ```bash
-npm install node-captcha
+npm install next-captcha
 ```
 
 ## 运行要求
@@ -90,33 +90,33 @@ npm install node-captcha
 ### CommonJS
 
 ```js
-const { ClickBuilder } = require('node-captcha');
-const Click = require('node-captcha/click');
+const { ClickBuilder } = require('next-captcha');
+const Click = require('next-captcha/click');
 ```
 
 ### 原生 ESM
 
 ```js
-import { ClickBuilder } from 'node-captcha';
-import * as Click from 'node-captcha/click';
+import { ClickBuilder } from 'next-captcha';
+import * as Click from 'next-captcha/click';
 ```
 
 ### TypeScript
 
 ```ts
-import { ClickBuilder, loadImageFromPath } from 'node-captcha';
-import { withChars, withBackgrounds } from 'node-captcha/click';
+import { ClickBuilder, loadImageFromPath } from 'next-captcha';
+import { withChars, withBackgrounds } from 'next-captcha/click';
 ```
 
 ## 包导出入口
 
-- `node-captcha`
-- `node-captcha/click`
-- `node-captcha/slide`
-- `node-captcha/slide-region`
-- `node-captcha/rotate`
-- `node-captcha/base/tools` ← 图片/字体工具
-- `node-captcha/base/canvas-adapter` ← 高级自定义适配场景使用
+- `next-captcha`
+- `next-captcha/click`
+- `next-captcha/slide`
+- `next-captcha/slide-region`
+- `next-captcha/rotate`
+- `next-captcha/base/tools` ← 图片/字体工具
+- `next-captcha/base/canvas-adapter` ← 高级自定义适配场景使用
 
 ## 模块格式支持
 
@@ -128,9 +128,9 @@ import { withChars, withBackgrounds } from 'node-captcha/click';
 
 ## Base 工具封装
 
-对于普通使用者，优先直接从主入口使用 `loadImageFromPath`、`loadImageFromBuffer`、`registerFontFromPath`；如果更偏好子路径导入，也可以使用 `node-captcha/base/tools`。
+对于普通使用者，优先直接从主入口使用 `loadImageFromPath`、`loadImageFromBuffer`、`registerFontFromPath`；如果更偏好子路径导入，也可以使用 `next-captcha/base/tools`。
 
-`node-captcha/base/tools` 提供了公开工具方法：
+`next-captcha/base/tools` 提供了公开工具方法：
 
 - `loadImageFromPath(path)`
 - `loadImageFromBuffer(buffer)`
@@ -159,14 +159,14 @@ import { withChars, withBackgrounds } from 'node-captcha/click';
 ### 示例：文本点选验证码
 
 ```ts
-import { ClickBuilder, loadImageFromPath } from 'node-captcha';
+import { ClickBuilder, loadImageFromPath } from 'next-captcha';
 import {
   withBackgrounds,
   withChars,
   withRangeLen,
   withRangeVerifyLen,
-} from 'node-captcha/click';
-import { loadImageFromPath } from 'node-captcha/base/tools';
+} from 'next-captcha/click';
+import { loadImageFromPath } from 'next-captcha/base/tools';
 
 const builder = new ClickBuilder();
 
@@ -191,9 +191,9 @@ const thumbImage = await data.getThumbImage().toBuffer();
 ### 示例：图形点选验证码
 
 ```ts
-import { ClickBuilder, loadImageFromPath } from 'node-captcha';
-import { withBackgrounds, withShapes } from 'node-captcha/click';
-import { loadImageFromPath } from 'node-captcha/base/tools';
+import { ClickBuilder, loadImageFromPath } from 'next-captcha';
+import { withBackgrounds, withShapes } from 'next-captcha/click';
+import { loadImageFromPath } from 'next-captcha/base/tools';
 
 const builder = new ClickBuilder();
 
@@ -268,7 +268,7 @@ const data = await captcha.generate();
 ### 点选验证码校验
 
 ```ts
-import { validate as validateClick } from 'node-captcha/click';
+import { validate as validateClick } from 'next-captcha/click';
 const ok = validateClick(srcX, srcY, x, y, width, height, padding);
 ```
 
@@ -286,9 +286,9 @@ const ok = validateClick(srcX, srcY, x, y, width, height, padding);
 ### 示例
 
 ```ts
-import { SlideBuilder, loadImageFromPath } from 'node-captcha';
-import { withBackgrounds, withGraphImages } from 'node-captcha/slide';
-import { loadImageFromPath } from 'node-captcha/base/tools';
+import { SlideBuilder, loadImageFromPath } from 'next-captcha';
+import { withBackgrounds, withGraphImages } from 'next-captcha/slide';
+import { loadImageFromPath } from 'next-captcha/base/tools';
 
 const builder = new SlideBuilder();
 
@@ -310,7 +310,7 @@ const data = await captcha.generate();
 ### 拖拽模式示例
 
 ```ts
-import { SlideRegionBuilder } from 'node-captcha/slide-region';
+import { SlideRegionBuilder } from 'next-captcha/slide-region';
 
 const builder = new SlideRegionBuilder();
 const captcha = builder.makeDragDrop();
@@ -351,13 +351,13 @@ const captcha = builder.makeDragDrop();
 ### 滑动验证码校验
 
 ```ts
-import { validate as validateSlide } from 'node-captcha/slide';
+import { validate as validateSlide } from 'next-captcha/slide';
 const ok = validateSlide(srcX, srcY, x, y, padding);
 ```
 
 ### 拖拽别名模块
 
-`node-captcha/slide-region` 还额外提供：
+`next-captcha/slide-region` 还额外提供：
 
 - `SlideRegionBuilder`
 - `SlideRegionCaptcha`
@@ -372,9 +372,9 @@ const ok = validateSlide(srcX, srcY, x, y, padding);
 ### 示例
 
 ```ts
-import { RotateBuilder, loadImageFromPath } from 'node-captcha';
-import { withImages, withRangeAnglePos } from 'node-captcha/rotate';
-import { loadImageFromPath } from 'node-captcha/base/tools';
+import { RotateBuilder, loadImageFromPath } from 'next-captcha';
+import { withImages, withRangeAnglePos } from 'next-captcha/rotate';
+import { loadImageFromPath } from 'next-captcha/base/tools';
 
 const builder = new RotateBuilder();
 
@@ -419,7 +419,7 @@ const data = await captcha.generate();
 ### 旋转验证码校验
 
 ```ts
-import { validate as validateRotate } from 'node-captcha/rotate';
+import { validate as validateRotate } from 'next-captcha/rotate';
 const ok = validateRotate(userAngle, targetAngle, padding);
 ```
 
@@ -428,7 +428,7 @@ const ok = validateRotate(userAngle, targetAngle, padding);
 ## 主入口校验方法
 
 ```ts
-import { validateClick, validateSlide, validateRotate } from 'node-captcha';
+import { validateClick, validateSlide, validateRotate } from 'next-captcha';
 ```
 
 
