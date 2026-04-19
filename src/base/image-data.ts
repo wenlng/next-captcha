@@ -23,13 +23,9 @@ export class JPEGImageData implements ImageData {
   private quality: number;
   private cachedBuffer: Buffer | null = null;
   private cachedDataURL: string | null = null;
-  /** Cache dimensions so they remain available after disposal. */
   private readonly width: number;
   private readonly height: number;
 
-  /**
-   * Create a JPEG image wrapper for a canvas instance.
-   */
   constructor(canvas: any, quality: number = 90) {
     this.canvas = canvas;
     this.quality = quality;
@@ -101,7 +97,6 @@ export class PNGImageData implements ImageData {
   private canvas: any;
   private cachedBuffer: Buffer | null = null;
   private cachedDataURL: string | null = null;
-  /** Cache dimensions so they remain available after disposal. */
   private readonly width: number;
   private readonly height: number;
 

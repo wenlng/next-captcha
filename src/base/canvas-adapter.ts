@@ -51,7 +51,7 @@ function tryRequireCanvas(): any {
     cachedCanvasModule = canvasModule;
     return canvasModule;
   } catch (e) {
-    // Fall through to the local package lookup.
+    // ...
   }
 
   try {
@@ -63,7 +63,7 @@ function tryRequireCanvas(): any {
       return canvasModule;
     }
   } catch (e) {
-    // Ignore and throw the final installation hint below.
+    // ...
   }
 
   throw new Error('Cannot find @napi-rs/canvas. Please install it: npm install @napi-rs/canvas');

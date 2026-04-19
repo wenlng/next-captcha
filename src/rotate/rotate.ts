@@ -7,6 +7,7 @@
  */
 
 import { createCanvas, loadImage, getContext } from '../base/canvas-adapter';
+import { drawImageCoverRandom } from '../base/helper';
 import { CaptchaData, Block, Options, Resources, Option, Resource } from './types';
 import { defaultOptions, defaultResource } from './default';
 import { randInt, randIndex } from '../base/random';
@@ -19,7 +20,6 @@ export class RotateCaptcha {
   private opts: Options;
   private resources: Resources;
 
-  /** Create a rotate captcha generator. */
   constructor(opts?: Option[], resources?: Resource[]) {
     this.opts = this.createDefaultOptions();
     this.resources = this.createDefaultResources();
@@ -129,7 +129,7 @@ export class RotateCaptcha {
 
       let drawSuccess = false;
       try {
-        ctx.drawImage(bgImage, -size / 2, -size / 2, size, size);
+        drawImageCoverRandom(ctx, bgImage, -size / 2, -size / 2, size, size);
         drawSuccess = true;
       } catch (e: any) {
         logger.warn('Failed to draw background image:', e?.message || String(e));

@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const { loadImage, registerFont } = require('node-captcha');
+const { loadImage, registerFont } = require('next-captcha');
 const { charsFilePath, fontsDir, imagesDir, thumbsDir, tilesDir } = require('./paths');
 
 function listFilesInNestedDirs(rootDir, fileName) {

@@ -1,14 +1,14 @@
 {
-  "name": "node-captcha-example",
+  "name": "next-captcha-example",
   "version": "0.0.1",
-  "description": "node-captcha example",
+  "description": "next-captcha example",
   "main": "server.js",
   "scripts": {
     "start": "node --watch --watch-path=./ --watch-path=.. server.js"
   },
   "dependencies": {
     "express": "^4.18.2",
-    "node-captcha": "file:.."
+    "next-captcha": "file:.."
   },
   "engines": {
     "node": ">=14.0.0"

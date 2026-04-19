@@ -3,7 +3,6 @@
  * @Date 2026/04/18
  * @Email wengaolng@gmail.com
  *
- * Validation helpers for rotate captchas.
  */
 
 /** Check whether the submitted rotation is within tolerance. */

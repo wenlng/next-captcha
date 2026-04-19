@@ -3,7 +3,6 @@
  * @Date 2026/04/18
  * @Email wengaolng@gmail.com
  *
- * Resource builder helpers for the click captcha module.
  */
 
 import { Resources } from './types';

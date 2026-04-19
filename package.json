@@ -1,6 +1,6 @@
 {
-  "name": "node-captcha",
-  "version": "0.0.1",
+  "name": "next-captcha",
+  "version": "0.0.2",
   "private": false,
   "description": "Behavioral captcha generators for Node.js, including click, slide, drag, and rotate variants",
   "license": "Apache-2.0",
@@ -18,11 +18,11 @@
     "typescript"
   ],
   "bugs": {
-    "url": "https://github.com/wenlng/node-captcha/issues"
+    "url": "https://github.com/wenlng/next-captcha/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/wenlng/node-captcha.git"
+    "url": "git+https://github.com/wenlng/next-captcha.git"
   },
   "main": "./dist/index.js",
   "module": "./dist-esm/index.js",

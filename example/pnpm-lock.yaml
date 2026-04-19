@@ -8,7 +8,7 @@ dependencies:
   express:
     specifier: ^4.18.2
     version: 4.18.2
-  node-captcha:
+  next-captcha:
     specifier: file:..
     version: file:..
 
@@ -626,7 +626,7 @@ packages:
 
   file:..:
     resolution: {directory: .., type: directory}
-    name: node-captcha
+    name: next-captcha
     engines: {node: '>=14.0.0'}
     dependencies:
       '@napi-rs/canvas': 0.1.99

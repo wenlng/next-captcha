@@ -92,3 +92,45 @@ export function lenChineseChar(str: string): number {
 export function isChineseChar(str: string): boolean {
   return /[\u4e00-\u9fa5]/.test(str);
 }
+
+/**
+ * Draw an image into a destination rect using CSS `background-size: cover` semantics.
+ * The source crop area is randomized along the overflow axis to avoid always using the center.
+ */
+export function drawImageCoverRandom(
+  ctx: any,
+  image: any,
+  dx: number,
+  dy: number,
+  dWidth: number,
+  dHeight: number
+): void {
+  const srcWidth = Number(image?.width ?? image?.naturalWidth ?? image?.videoWidth ?? 0);
+  const srcHeight = Number(image?.height ?? image?.naturalHeight ?? image?.videoHeight ?? 0);
+
+  if (!srcWidth || !srcHeight || !dWidth || !dHeight) {
+    ctx.drawImage(image, dx, dy, dWidth, dHeight);
+    return;
+  }
+
+  const targetAspect = dWidth / dHeight;
+  const sourceAspect = srcWidth / srcHeight;
+
+  let sx = 0;
+  let sy = 0;
+  let sWidth = srcWidth;
+  let sHeight = srcHeight;
+
+  if (sourceAspect > targetAspect) {
+    sWidth = srcHeight * targetAspect;
+    const maxOffsetX = Math.max(srcWidth - sWidth, 0);
+    sx = maxOffsetX > 0 ? Math.random() * maxOffsetX : 0;
+  } else if (sourceAspect < targetAspect) {
+    sHeight = srcWidth / targetAspect;
+    const maxOffsetY = Math.max(srcHeight - sHeight, 0);
+    sy = maxOffsetY > 0 ? Math.random() * maxOffsetY : 0;
+  }
+
+  ctx.drawImage(image, sx, sy, sWidth, sHeight, dx, dy, dWidth, dHeight);
+}
+

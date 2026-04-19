@@ -11,7 +11,7 @@ import { CaptchaData, Dot, Options, Resources, Option, Resource } from './types'
 import { defaultOptions, defaultResource } from './default';
 import { randInt, perm, randIndex } from '../base/random';
 import { randHexColor, randImage, randString } from '../base/randgen';
-import { lenChineseChar } from '../base/helper';
+import { lenChineseChar, drawImageCoverRandom } from '../base/helper';
 import { JPEGImageData, PNGImageData, ImageData } from '../base/image-data';
 import { RangeVal, DistortLevel } from '../base/types';
 import { logger } from '../base/logger';
@@ -30,7 +30,6 @@ export class ClickCaptcha {
   private static readonly DEFAULT_CJK_FONT_FAMILY = '"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Micro Hei", sans-serif';
   private static readonly DEFAULT_LATIN_FONT_FAMILY = 'Arial, "Helvetica Neue", Helvetica, sans-serif';
 
-  /** Create a click captcha generator. */
   constructor(mode: Mode, opts?: Option[], resources?: Resource[]) {
     this.mode = mode;
     this.opts = this.createDefaultOptions();
@@ -500,7 +499,7 @@ export class ClickCaptcha {
       try {
         ctx.save();
         ctx.globalAlpha = Math.min(Math.max(this.opts.imageAlpha, 0), 1);
-        ctx.drawImage(bgImage, 0, 0, size.width, size.height);
+        drawImageCoverRandom(ctx, bgImage, 0, 0, size.width, size.height);
         ctx.restore();
         drawSuccess = true;
       } catch (e: any) {
@@ -544,7 +543,7 @@ export class ClickCaptcha {
     if (bgImage) {
       let drawSuccess = false;
       try {
-        ctx.drawImage(bgImage, 0, 0, size.width, size.height);
+        drawImageCoverRandom(ctx, bgImage, 0, 0, size.width, size.height);
         drawSuccess = true;
       } catch (e: any) {
         logger.warn('Failed to draw thumb background image:', e?.message || String(e));

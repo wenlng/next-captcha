@@ -38,7 +38,5 @@ export interface Resources {
   images: any[];
 }
 
-/** Mutates rotate captcha options. */
 export type Option = (opts: Options) => void;
-/** Mutates rotate captcha resources. */
 export type Resource = (resources: Resources) => void;

@@ -1,5 +1,5 @@
 const express = require('express');
-const { SlideBuilder, Slide, validateSlide } = require('node-captcha');
+const { SlideBuilder, Slide, validateSlide } = require('next-captcha');
 const { slideImageSize } = require('../lib/paths');
 const { loadImageResources, loadSlideGraphResources, slideImagePaths, slideTileDirs } = require('../lib/assets');
 const { createSlideInitialPosition } = require('../lib/slide');
