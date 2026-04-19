@@ -28,7 +28,6 @@ export class SlideCaptcha {
   private resources: Resources;
   private mode: Mode;
 
-  /** Create a slide captcha generator. */
   constructor(mode: Mode, opts?: Option[], resources?: Resource[]) {
     this.mode = mode;
     this.opts = this.createDefaultOptions();

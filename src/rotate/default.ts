@@ -21,6 +21,6 @@ export function defaultOptions(): (opts: Options) => void {
 /** Return a mutator that applies default rotate captcha resources. */
 export function defaultResource(): (resources: Resources) => void {
   return (resources: Resources) => {
-    // No default resources are bundled. Callers must provide them.
+    // ...
   };
 }

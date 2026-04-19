@@ -14,7 +14,6 @@ export class SlideBuilder {
   private opts: Option[] = [];
   private resources: Resource[] = [];
 
-  /** Create a builder with optional initial options. */
   constructor(opts?: Option[]) {
     if (opts) {
       this.opts = opts;

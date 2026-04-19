@@ -3,7 +3,6 @@
  * @Date 2026/04/18
  * @Email wengaolng@gmail.com
  *
- * Type definitions for the click captcha module.
  */
 
 import { Size, RangeVal, Point } from '../base/types';

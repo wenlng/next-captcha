@@ -64,10 +64,8 @@ class Logger {
   }
 }
 
-/** Export the singleton logger instance. */
 export const logger = new Logger();
 
-/** Initialize the logger from the environment when configured. */
 if (process.env.NODE_CAPTCHA_LOG_LEVEL) {
   const envLevel = process.env.NODE_CAPTCHA_LOG_LEVEL.toLowerCase() as LogLevel;
   if (['none', 'warn', 'error', 'debug'].includes(envLevel)) {

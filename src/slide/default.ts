@@ -33,6 +33,6 @@ export function defaultOptions(): (opts: Options) => void {
  */
 export function defaultResource(): (resources: Resources) => void {
   return (resources: Resources) => {
-    // No default resources are bundled. Callers must provide them.
+    // ...
   };
 }

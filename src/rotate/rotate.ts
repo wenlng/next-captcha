@@ -20,7 +20,6 @@ export class RotateCaptcha {
   private opts: Options;
   private resources: Resources;
 
-  /** Create a rotate captcha generator. */
   constructor(opts?: Option[], resources?: Resource[]) {
     this.opts = this.createDefaultOptions();
     this.resources = this.createDefaultResources();

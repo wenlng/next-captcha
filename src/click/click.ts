@@ -30,7 +30,6 @@ export class ClickCaptcha {
   private static readonly DEFAULT_CJK_FONT_FAMILY = '"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Micro Hei", sans-serif';
   private static readonly DEFAULT_LATIN_FONT_FAMILY = 'Arial, "Helvetica Neue", Helvetica, sans-serif';
 
-  /** Create a click captcha generator. */
   constructor(mode: Mode, opts?: Option[], resources?: Resource[]) {
     this.mode = mode;
     this.opts = this.createDefaultOptions();

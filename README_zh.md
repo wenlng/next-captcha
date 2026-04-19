@@ -1,6 +1,6 @@
 <div align="center">
 <img width="120" style="padding-top: 50px; margin: 0;" src="https://github.com/wenlng/git-assets/blob/master/go-captcha/gocaptcha_logo.svg?raw=true"/>
-<h1 style="margin: 0; padding: 0">GoCaptcha</h1>
+<h1 style="margin: 0; padding: 0">NextCaptcha</h1>
 <p>Node.js 行为验证码</p>
 <a href="https://www.npmjs.com/package/next-captcha"><img src="https://img.shields.io/npm/v/next-captcha.svg"/></a>
 <a href="./package.json"><img src="https://img.shields.io/badge/Node-%3E%3D14-green.svg"/></a>
@@ -30,24 +30,24 @@
 
 ## 项目生态
 
-| 名称                                                                         | 描述                                                                                          |
-|----------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-| [document](http://gocaptcha.wencodes.com)                                  | GoCaptcha 文档                                                                                |
-| [online demo](http://gocaptcha.wencodes.com/demo/)                         | GoCaptcha 在线演示                                                                              |
-| [next-captcha](https://github.com/wenlng/next-captcha)                     | NodeJS 验证码                                                                                  |
-| [go-captcha-example](https://github.com/wenlng/go-captcha-example)         | Golang + 前端 + APP实例                                                                         |
-| [go-captcha-assets](https://github.com/wenlng/go-captcha-assets)           | Golang 内嵌素材资源                                                                               |
-| [go-captcha](https://github.com/wenlng/go-captcha)                         | Golang 验证码                                                                                  |
-| [go-captcha-jslib](https://github.com/wenlng/go-captcha-jslib)             | Javascript 验证码                                                                              |
-| [go-captcha-vue](https://github.com/wenlng/go-captcha-vue)                 | Vue 验证码                                                                                     |
-| [go-captcha-react](https://github.com/wenlng/go-captcha-react)             | React 验证码                                                                                   |
-| [go-captcha-angular](https://github.com/wenlng/go-captcha-angular)         | Angular 验证码                                                                                 |
-| [go-captcha-svelte](https://github.com/wenlng/go-captcha-svelte)           | Svelte 验证码                                                                                  |
-| [go-captcha-solid](https://github.com/wenlng/go-captcha-solid)             | Solid 验证码                                                                                   |
-| [go-captcha-uni](https://github.com/wenlng/go-captcha-uni)                 | UniApp 验证码，兼容 App、小程序、快应用等                                                                  |
+| 名称                                                                         | 描述                                                                                      |
+|----------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| [document](http://gocaptcha.wencodes.com)                                  | Captcha 文档                                                                              |
+| [online demo](http://gocaptcha.wencodes.com/demo/)                         | Captcha 在线演示                                                                            |
+| [next-captcha](https://github.com/wenlng/next-captcha)                     | NodeJS 验证码                                                                              |
+| [go-captcha-example](https://github.com/wenlng/go-captcha-example)         | Golang + 前端 + APP实例                                                                     |
+| [go-captcha-assets](https://github.com/wenlng/go-captcha-assets)           | Golang 内嵌素材资源                                                                           |
+| [go-captcha](https://github.com/wenlng/go-captcha)                         | Golang 验证码                                                                              |
+| [go-captcha-jslib](https://github.com/wenlng/go-captcha-jslib)             | Javascript 验证码                                                                          |
+| [go-captcha-vue](https://github.com/wenlng/go-captcha-vue)                 | Vue 验证码                                                                                 |
+| [go-captcha-react](https://github.com/wenlng/go-captcha-react)             | React 验证码                                                                               |
+| [go-captcha-angular](https://github.com/wenlng/go-captcha-angular)         | Angular 验证码                                                                             |
+| [go-captcha-svelte](https://github.com/wenlng/go-captcha-svelte)           | Svelte 验证码                                                                              |
+| [go-captcha-solid](https://github.com/wenlng/go-captcha-solid)             | Solid 验证码                                                                               |
+| [go-captcha-uni](https://github.com/wenlng/go-captcha-uni)                 | UniApp 验证码，兼容 App、小程序、快应用等                                                              |
 | [go-captcha-service](https://github.com/wenlng/go-captcha-service)         | GoCaptcha 服务，支持二进制、Docker镜像等方式部署，<br/> 提供 HTTP/GRPC 方式访问接口，<br/>可用单机模式和分布式（服务发现、负载均衡、动态配置等） |
-| [go-captcha-service-sdk](https://github.com/wenlng/go-captcha-service-sdk) | GoCaptcha 服务SDK工具包，包含 HTTP/GRPC 请求服务接口，<br/>支持静态模式、服务发现、负载均衡                                |
-| ...                                                                        |                                                                                             |
+| [go-captcha-service-sdk](https://github.com/wenlng/go-captcha-service-sdk) | GoCaptcha 服务SDK工具包，包含 HTTP/GRPC 请求服务接口，<br/>支持静态模式、服务发现、负载均衡                            |
+| ...                                                                        |                                                                                         |
 
 <br/>
 
